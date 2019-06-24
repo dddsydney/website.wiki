@@ -26,4 +26,4 @@ Once a build has completed a [release is triggered](https://dev.azure.com/dddsyd
 * When you push to `master` it'll "just build", unless you fail the build (hard to do, but you can do it)
 * A deployment can take up to 30 minutes, Azure CDN is slow to propagate changes, so if the release ran but you don't see your changes, just wait a little longer
 * We have SSL, it's provided by Azure CDN, but it doesn't force the SSL redirect at the moment 😠 
-* The DNS is managed by Aaron, but you shouldn't need to change anything there
+* The DNS is managed by Aaron in DNSimple, but you shouldn't need to change anything there
