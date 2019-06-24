@@ -2,10 +2,9 @@ The website runs as a static website within the Azure subscription for DDD Sydne
 
 Aaron has [blogged about the approach](https://www.aaron-powell.com/posts/2018-06-21-cutting-azure-costs/) in the past, and the reasons why it is the way it is.
 
-For the deployments an Azure Pipeline is run, you can see it [here](https://dev.azure.com/dddsydney/Website/_build?definitionId=4). This is automatically triggered when a push is made to GitHub and runs the following process:
+For the deployments an Azure Pipeline is run, you can see it [here](https://dev.azure.com/dddsydney/Website/_build?definitionId=4) using the [yaml pipeline](https://github.com/dddsydney/website/blob/master/azure-pipelines.yml). This is automatically triggered when a push is made to GitHub and runs the following process:
 
 * Cloning the git repo
-* Settings up `yarn` (it uses that for some steps, why? Well DDD Perth was originally configured that way)
 * Install the node modules
 * Build the next.js app
 * Export the next.js app to a static site
